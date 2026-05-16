@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil</title>
+    <link rel="stylesheet" href="/dashboard-style.css">
+
+    <nav id="nav">
+        <nav><a href="/dash">Accueil</a></nav>
+        <nav><a href="/apropos">À propos</a></nav>
+        <nav><a href="/">Login</a></nav>
+    </nav>
+
+</head>
+<body>
+    <h1>Tableau de bord</h1>
+
+    <h3 id="listePH3">Liste de Projets</h3>
+
+    <table id="table" border="1">
+        <tr>
+            <th>Id</th>
+            <th>Titre</th>
+            <th>Date de creation</th>
+            <th>Action</th>
+        </tr>
+        <% for(i=0 ; i<r.length ; i++){ %>
+            <tr>
+                <th style="display: none;"><%= r[i].projetID %></th>
+                <td><%= i+1 %></td>
+                <td><%= r[i].titre %></td>
+                <td>
+                    <%= new Date(r[i].created_at).toLocaleString('fr-FR') %>
+                </td>
+
+                <td>
+                    <button id="btnOuvrirProjet" onclick="ouvrirProjet(this)">Ouvrir</button>
+                    <button id="btnModifProjet" onclick="modifProjet(this)">Modifier</button>
+                    <button id="btnSupprProjet" onclick="supprProjet(this)">Supprimer</button>
+                </td>
+            </tr>
+        <%}%>
+    </table>
+    <br><br>
+
+    <div id="divform" style="display: none;">
+        <form action="">      
+            <label for="titre">Titre</label>
+            <input type="text" id="titre" name="titre" placeholder="Nom de projet...">
+        </form>
+    </div>
+
+    <br>
+    <button id="btnAff" onclick="aff()"> + - </button>
+    <button id="btnAdd" onclick="shareForm()"> + Ajouter</button>
+
+    <script src="/dashboard-script.js"></script>
+</body>
+</html>

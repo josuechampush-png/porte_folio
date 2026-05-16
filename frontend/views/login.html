@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="/login-style.css">
+</head>
+<body>
+
+    <div id="conteneur">
+
+        <div id="divh1">
+            <h1 id="h1">Connection</h1>
+        </div>
+        <div id="divform">
+
+            <form action="">
+                <div id="divnom" style="display: none;">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" placeholder="Nom...">
+                </div>
+
+                <div id="divemail">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Email...">
+                </div>
+
+                <div id="divpwd">
+                    <label for="password">Mot de passe</label>
+                    <input type="password" id="password" name="password" placeholder="mot de passe...">
+                </div>
+
+                <button id="btnconn" type="button" onclick="connexion()">Connexion</button>
+
+                <p id="p">
+                    Si vous n'avez pas de compe
+                </p>
+                <button id="btninscript" type="button" onclick="inscription()">Incrivez-vous</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="/login-script.js"></script>
+</body>
+</html>

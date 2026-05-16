@@ -1,0 +1,522 @@
+
+
+
+/* ======================================== */
+/* RESET CSS */
+/* ======================================== */
+
+/* Supprime les marges par défaut */
+*{
+
+    /* Marge zéro */
+    margin: 0;
+
+    /* Padding zéro */
+    padding: 0;
+
+    /* Evite les débordements */
+    box-sizing: border-box;
+}
+
+
+
+/* ======================================== */
+/* VARIABLES CSS */
+/* ======================================== */
+
+:root{
+
+    /* Couleur principale */
+    --color-primary: #2563eb;
+
+    /* Couleur secondaire */
+    --color-secondary: #1e40af;
+
+    /* Couleur du texte sombre */
+    --color-text-dark: #1e293b;
+
+    /* Couleur blanche */
+    --color-white: #ffffff;
+
+    /* Couleur des placeholders */
+    --color-placeholder: #64748b;
+
+    /* Couleur fond input */
+    --color-input-bg: rgba(255,255,255,0.92);
+}
+
+
+
+/* ======================================== */
+/* BODY */
+/* ======================================== */
+
+body{
+
+    /* Police moderne */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Dégradé moderne */
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #60a5fa,
+        #93c5fd
+    );
+
+    /* Active flexbox */
+    display: flex;
+
+    /* Centre horizontalement */
+    justify-content: center;
+
+    /* Centre verticalement */
+    align-items: center;
+
+    /* Hauteur minimale */
+    min-height: 100vh;
+
+    /* Espacement intérieur */
+    padding: 20px;
+
+    /* Cache débordement horizontal */
+    overflow-x: hidden;
+}
+
+
+
+/* ======================================== */
+/* CONTENEUR */
+/* ======================================== */
+
+#conteneur{
+
+    /* Fond transparent moderne */
+    background: rgba(255,255,255,0.18);
+
+    /* Effet de flou */
+    backdrop-filter: blur(12px);
+
+    /* Bordure légère */
+    border: 1px solid rgba(255,255,255,0.3);
+
+    /* Ombre moderne */
+    box-shadow: 0px 10px 35px rgba(0,0,0,0.2);
+
+    /* Coins arrondis */
+    border-radius: 24px;
+
+    /* Espacement intérieur */
+    padding: 35px;
+
+    /* Largeur responsive */
+    width: 100%;
+
+    /* Largeur maximale */
+    max-width: 430px;
+
+    /* Centre le texte */
+    text-align: center;
+
+    /* Animation */
+    animation: apparition 0.7s ease;
+}
+
+
+
+/* ======================================== */
+/* DIV TITRE */
+/* ======================================== */
+
+#divh1{
+
+    /* Espace sous le titre */
+    margin-bottom: 35px;
+}
+
+
+
+/* ======================================== */
+/* TITRE PRINCIPAL */
+/* ======================================== */
+
+#divh1 h1{
+
+    /* Couleur blanche */
+    color: white;
+
+    /* Taille texte */
+    font-size: 2.2rem;
+
+    /* Espacement bas */
+    margin-bottom: 10px;
+}
+
+
+
+/* ======================================== */
+/* LABELS */
+/* ======================================== */
+
+label{
+
+    /* Affichage bloc */
+    display: block;
+
+    /* Alignement gauche */
+    text-align: left;
+
+    /* Couleur blanche */
+    color: white;
+
+    /* Texte gras */
+    font-weight: bold;
+
+    /* Taille texte */
+    font-size: 1rem;
+
+    /* Espacement bas */
+    margin-bottom: 8px;
+}
+
+
+
+/* ======================================== */
+/* INPUTS */
+/* ======================================== */
+
+input{
+
+    /* Largeur complète */
+    width: 100%;
+
+    /* Espacement intérieur */
+    padding: 14px;
+
+    /* Taille texte */
+    font-size: 1rem;
+
+    /* Bordure */
+    border: 1px solid rgba(255,255,255,0.4);
+
+    /* Coins arrondis */
+    border-radius: 14px;
+
+    /* Fond clair */
+    background: var(--color-input-bg);
+
+    /* Couleur texte foncée */
+    color: var(--color-text-dark);
+
+    /* Texte plus visible */
+    font-weight: 600;
+
+    /* Espacement bas */
+    margin-bottom: 22px;
+
+    /* Animation */
+    transition: 0.3s;
+}
+
+
+
+/* ======================================== */
+/* PLACEHOLDER */
+/* ======================================== */
+
+input::placeholder{
+
+    /* Couleur placeholder */
+    color: var(--color-placeholder);
+}
+
+
+
+/* ======================================== */
+/* FOCUS INPUT */
+/* ======================================== */
+
+input:focus{
+
+    /* Retire contour navigateur */
+    outline: none;
+
+    /* Bordure blanche */
+    border-color: white;
+
+    /* Fond blanc */
+    background: white;
+
+    /* Ombre lumineuse */
+    box-shadow: 0px 0px 12px rgba(255,255,255,0.5);
+}
+
+
+
+/* ======================================== */
+/* PASSWORD */
+/* ======================================== */
+
+#password{
+
+    /* Espace supplémentaire */
+    margin-bottom: 30px;
+}
+
+
+
+/* ======================================== */
+/* BOUTONS */
+/* ======================================== */
+
+button{
+
+    /* Largeur complète */
+    width: 100%;
+
+    /* Hauteur */
+    height: 48px;
+
+    /* Taille texte */
+    font-size: 1rem;
+
+    /* Texte gras */
+    font-weight: bold;
+
+    /* Curseur */
+    cursor: pointer;
+
+    /* Retire bordure */
+    border: none;
+
+    /* Coins arrondis */
+    border-radius: 14px;
+
+    /* Fond blanc */
+    background: white;
+
+    /* Couleur texte */
+    color: var(--color-primary);
+
+    /* Transition */
+    transition: all 0.3s ease;
+}
+
+
+
+/* ======================================== */
+/* HOVER BOUTON */
+/* ======================================== */
+
+button:hover{
+
+    /* Monte légèrement */
+    transform: translateY(-3px);
+
+    /* Ombre */
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+
+    /* Fond bleu */
+    background: var(--color-primary);
+
+    /* Texte blanc */
+    color: white;
+}
+
+
+
+/* ======================================== */
+/* CLASSE SANS ANIMATION */
+/* ======================================== */
+
+.no-animation{
+
+    /* Supprime animation */
+    transition: none !important;
+}
+
+
+
+/* ======================================== */
+/* HOVER DESACTIVE */
+/* ======================================== */
+
+.no-animation:hover{
+
+    /* Pas de déplacement */
+    transform: none !important;
+
+    /* Pas d'ombre */
+    box-shadow: none !important;
+}
+
+
+
+/* ======================================== */
+/* PARAGRAPHES */
+/* ======================================== */
+
+p{
+
+    /* Couleur blanche */
+    color: white;
+
+    /* Taille texte */
+    font-size: 1rem;
+
+    /* Espace haut */
+    margin-top: 20px;
+}
+
+
+
+/* ======================================== */
+/* LIENS */
+/* ======================================== */
+
+a{
+
+    /* Couleur blanche */
+    color: white;
+
+    /* Retire soulignement */
+    text-decoration: none;
+
+    /* Texte gras */
+    font-weight: bold;
+
+    /* Transition */
+    transition: 0.3s;
+}
+
+
+
+/* ======================================== */
+/* HOVER LIENS */
+/* ======================================== */
+
+a:hover{
+
+    /* Souligne lien */
+    text-decoration: underline;
+}
+
+
+
+/* ======================================== */
+/* ANIMATION */
+/* ======================================== */
+
+@keyframes apparition{
+
+    from{
+
+        /* Invisible */
+        opacity: 0;
+
+        /* Descend */
+        transform: translateY(30px);
+    }
+
+    to{
+
+        /* Visible */
+        opacity: 1;
+
+        /* Position normale */
+        transform: translateY(0px);
+    }
+}
+
+
+
+/* ======================================== */
+/* RESPONSIVE TABLETTE */
+/* ======================================== */
+
+@media screen and (max-width: 768px){
+
+    #conteneur{
+
+        /* Largeur plus grande */
+        max-width: 90%;
+    }
+
+    #divh1 h1{
+
+        /* Taille réduite */
+        font-size: 2rem;
+    }
+}
+
+
+
+/* ======================================== */
+/* RESPONSIVE MOBILE */
+/* ======================================== */
+
+@media screen and (max-width: 480px){
+
+    body{
+
+        /* Réduit padding */
+        padding: 15px;
+    }
+
+    #conteneur{
+
+        /* Réduit padding */
+        padding: 25px;
+    }
+
+    #divh1 h1{
+
+        /* Réduit taille */
+        font-size: 1.8rem;
+    }
+
+    label{
+
+        /* Taille plus petite */
+        font-size: 0.95rem;
+    }
+
+    input{
+
+        /* Taille plus petite */
+        font-size: 0.95rem;
+
+        /* Padding réduit */
+        padding: 12px;
+    }
+
+    button{
+
+        /* Taille texte */
+        font-size: 0.95rem;
+
+        /* Hauteur réduite */
+        height: 45px;
+    }
+
+    p{
+
+        /* Taille réduite */
+        font-size: 0.95rem;
+    }
+
+    a{
+
+        /* Taille réduite */
+        font-size: 0.95rem;
+    }
+}
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,467 @@
+
+
+
+/* ============================= */
+/* RESET GENERAL */
+/* ============================= */
+
+/* Supprime les marges et espacements par défaut */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ============================= */
+/* STYLE GLOBAL DU BODY */
+/* ============================= */
+
+body{
+
+    /* Police moderne */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Couleur de fond */
+    background-color: #f4f7fa;
+
+    /* Couleur du texte */
+    color: #222;
+
+    /* Espacement intérieur */
+    padding: 30px;
+
+    /* Hauteur minimale */
+    min-height: 100vh;
+}
+
+
+/* ============================= */
+/* TITRE PRINCIPAL */
+/* ============================= */
+
+h1{
+
+    /* Taille du texte */
+    font-size: 2.5rem;
+
+    /* Alignement */
+    text-align: center;
+
+    /* Couleur */
+    color: #1e3a8a;
+
+    /* Espacement bas */
+    margin-bottom: 20px;
+}
+
+
+/* ============================= */
+/* LIEN LOGIN */
+/* ============================= */
+
+a{
+
+    /* Retire le soulignement */
+    text-decoration: none;
+
+    /* Couleur */
+    color: white;
+
+    /* Fond */
+    background-color: #2563eb;
+
+    /* Espacement intérieur */
+    padding: 10px 18px;
+
+    /* Coins arrondis */
+    border-radius: 8px;
+
+    /* Affichage */
+    display: inline-block;
+
+    /* Espacement bas */
+    margin-bottom: 25px;
+
+    /* Animation */
+    transition: 0.3s;
+}
+
+
+/* Effet hover */
+a:hover{
+
+    /* Couleur plus foncée */
+    background-color: #1d4ed8;
+}
+
+
+/* ============================= */
+/* SOUS TITRE */
+/* ============================= */
+
+#listePH3{
+
+    /* Taille du texte */
+    font-size: 1.4rem;
+
+    /* Espacement bas */
+    margin-bottom: 15px;
+
+    /* Couleur */
+    color: #111827;
+}
+
+
+/* ============================= */
+/* TABLEAU */
+/* ============================= */
+
+#table{
+
+    /* Largeur complète */
+    width: 100%;
+
+    /* Fusion des bordures */
+    border-collapse: collapse;
+
+    /* Fond */
+    background-color: white;
+
+    /* Ombre */
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+
+    /* Coins arrondis */
+    border-radius: 12px;
+
+    /* Cache le débordement */
+    overflow: hidden;
+}
+
+
+/* ============================= */
+/* EN TETE DU TABLEAU */
+/* ============================= */
+
+#table th{
+
+    /* Fond */
+    background-color: #2563eb;
+
+    /* Couleur du texte */
+    color: white;
+
+    /* Espacement */
+    padding: 15px;
+
+    /* Alignement */
+    text-align: center;
+}
+
+
+/* ============================= */
+/* CELLULES */
+/* ============================= */
+
+#table td{
+
+    /* Espacement intérieur */
+    padding: 15px;
+
+    /* Bordure basse */
+    border-bottom: 1px solid #ddd;
+
+    /* Alignement */
+    text-align: center;
+}
+
+
+/* ============================= */
+/* LIGNES DU TABLEAU */
+/* ============================= */
+
+#table tr:hover{
+
+    /* Fond au survol */
+    background-color: #f1f5f9;
+
+    /* Animation */
+    transition: 0.3s;
+}
+
+
+/* ============================= */
+/* BOUTONS */
+/* ============================= */
+
+button{
+
+    /* Retire bordure */
+    border: none;
+
+    /* Espacement intérieur */
+    padding: 10px 15px;
+
+    /* Coins arrondis */
+    border-radius: 8px;
+
+    /* Curseur */
+    cursor: pointer;
+
+    /* Texte */
+    color: white;
+
+    /* Gras */
+    font-weight: bold;
+
+    /* Espacement */
+    margin: 3px;
+
+    /* Animation */
+    transition: 0.3s;
+}
+
+
+/* ============================= */
+/* BOUTON OUVRIR */
+/* ============================= */
+
+#btnOuvrirProjet{
+
+    /* Fond vert */
+    background-color: #16a34a;
+}
+
+
+/* Hover */
+#btnOuvrirProjet:hover{
+
+    background-color: #15803d;
+}
+
+
+/* ============================= */
+/* BOUTON MODIFIER */
+/* ============================= */
+
+#btnModifProjet{
+
+    /* Fond orange */
+    background-color: #ea580c;
+}
+
+
+/* Hover */
+#btnModifProjet:hover{
+
+    background-color: #c2410c;
+}
+
+
+/* ============================= */
+/* BOUTON SUPPRIMER */
+/* ============================= */
+
+#btnSupprProjet{
+
+    /* Fond rouge */
+    background-color: #dc2626;
+}
+
+
+/* Hover */
+#btnSupprProjet:hover{
+
+    background-color: #b91c1c;
+}
+
+
+/* ============================= */
+/* BOUTON AFFICHAGE FORMULAIRE */
+/* ============================= */
+
+#btnAff{
+
+    /* Fond gris */
+    background-color: #4b5563;
+}
+
+
+/* Hover */
+#btnAff:hover{
+
+    background-color: #374151;
+}
+
+
+/* ============================= */
+/* BOUTON AJOUTER */
+/* ============================= */
+
+#btnAdd{
+
+    /* Fond bleu */
+    background-color: #2563eb;
+}
+
+
+/* Hover */
+#btnAdd:hover{
+
+    background-color: #1d4ed8;
+}
+
+
+/* ============================= */
+/* DIV FORMULAIRE */
+/* ============================= */
+
+#divform{
+
+    /* Fond */
+    background-color: white;
+
+    /* Espacement */
+    padding: 20px;
+
+    /* Coins */
+    border-radius: 12px;
+
+    /* Ombre */
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+
+    /* Largeur maximale */
+    max-width: 500px;
+}
+
+
+/* ============================= */
+/* LABEL */
+/* ============================= */
+
+label{
+
+    /* Affichage bloc */
+    display: block;
+
+    /* Espacement */
+    margin-bottom: 10px;
+
+    /* Gras */
+    font-weight: bold;
+}
+
+
+/* ============================= */
+/* INPUT */
+/* ============================= */
+
+input{
+
+    /* Largeur complète */
+    width: 100%;
+
+    /* Espacement */
+    padding: 12px;
+
+    /* Bordure */
+    border: 1px solid #ccc;
+
+    /* Coins */
+    border-radius: 8px;
+
+    /* Taille du texte */
+    font-size: 1rem;
+}
+
+
+/* Focus input */
+input:focus{
+
+    /* Retire contour par défaut */
+    outline: none;
+
+    /* Bordure bleue */
+    border: 1px solid #2563eb;
+
+    /* Effet lumineux */
+    box-shadow: 0px 0px 5px rgba(37,99,235,0.5);
+}
+
+
+/* ============================= */
+/* RESPONSIVE TABLETTE */
+/* ============================= */
+
+@media(max-width: 768px){
+
+    /* Réduction padding body */
+    body{
+        padding: 15px;
+    }
+
+    /* Taille titre */
+    h1{
+        font-size: 2rem;
+    }
+
+    /* Taille cellules */
+    #table th,
+    #table td{
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+    /* Boutons plus petits */
+    button{
+        padding: 8px 12px;
+        font-size: 0.8rem;
+    }
+}
+
+
+/* ============================= */
+/* RESPONSIVE MOBILE */
+/* ============================= */
+
+@media(max-width: 600px){
+
+    /* Tableau responsive */
+    #table{
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    /* Boutons pleine largeur */
+    #btnAff,
+    #btnAdd{
+
+        width: 100%;
+
+        margin-top: 10px;
+    }
+
+    /* Formulaire largeur complète */
+    #divform{
+        width: 100%;
+    }
+
+    /* Taille titre */
+    h1{
+        font-size: 1.7rem;
+    }
+}
+
+
+
+#nav{
+    display: flex;
+
+    /* Met les éléments à droite */
+    justify-content: flex-end;
+
+    /* Espace entre les éléments */
+    gap: 20px;
+}
+

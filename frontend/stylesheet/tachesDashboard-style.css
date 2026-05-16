@@ -1,0 +1,707 @@
+
+
+
+/* ======================================= */
+/* RESET CSS */
+/* ======================================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/* ======================================= */
+/* BODY */
+/* ======================================= */
+
+body{
+
+    /* Police */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Fond général */
+    background: #eef2f7;
+
+    /* Couleur texte */
+    color: #1f2937;
+
+    /* Espacement */
+    padding: 30px;
+
+    /* Hauteur minimum */
+    min-height: 100vh;
+}
+
+
+
+/* ======================================= */
+/* TITRE PRINCIPAL */
+/* ======================================= */
+
+h1{
+
+    font-size: 2.5rem;
+
+    text-align: center;
+
+    color: #1d4ed8;
+
+    margin-bottom: 20px;
+}
+
+
+
+/* ======================================= */
+/* LIEN */
+/* ======================================= */
+
+a{
+
+    display: inline-block;
+
+    text-decoration: none;
+
+    background-color: #2563eb;
+
+    color: white;
+
+    padding: 10px 18px;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+
+    margin-bottom: 25px;
+}
+
+
+
+/* Hover */
+a:hover{
+
+    background-color: #1e40af;
+}
+
+
+
+/* ======================================= */
+/* SOUS TITRE */
+/* ======================================= */
+
+#listeTH3{
+
+    font-size: 1.4rem;
+
+    margin-bottom: 15px;
+
+    color: #111827;
+}
+
+
+
+/* ======================================= */
+/* TABLEAU */
+/* ======================================= */
+
+#table{
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background-color: white;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.08);
+}
+
+
+
+/* ======================================= */
+/* HEADER TABLEAU */
+/* ======================================= */
+
+#table th{
+
+    background-color: #2563eb;
+
+    color: white;
+
+    padding: 15px;
+
+    text-align: center;
+}
+
+
+
+/* ======================================= */
+/* CELLULES */
+/* ======================================= */
+
+#table td{
+
+    padding: 14px;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    text-align: center;
+}
+
+
+
+/* ======================================= */
+/* HOVER LIGNES */
+/* ======================================= */
+
+#table tr:hover{
+
+    background-color: #f8fafc;
+
+    transition: 0.3s;
+}
+
+
+
+/* ======================================= */
+/* BOUTONS */
+/* ======================================= */
+
+button{
+
+    border: none;
+
+    padding: 10px 14px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    color: white;
+
+    font-weight: bold;
+
+    margin: 3px;
+
+    transition: 0.3s;
+}
+
+
+
+/* ======================================= */
+/* OUVRIR */
+/* ======================================= */
+
+#btnOuvrirTache{
+
+    background-color: #16a34a;
+}
+
+#btnOuvrirTache:hover{
+
+    background-color: #15803d;
+}
+
+
+
+/* ======================================= */
+/* MODIFIER */
+/* ======================================= */
+
+#btnModifTache{
+
+    background-color: #ea580c;
+}
+
+#btnModifTache:hover{
+
+    background-color: #c2410c;
+}
+
+
+
+/* ======================================= */
+/* PRIORITE */
+/* ======================================= */
+
+#btnPrioriteTache{
+
+    background-color: #9333ea;
+}
+
+#btnPrioriteTache:hover{
+
+    background-color: #7e22ce;
+}
+
+
+
+/* ======================================= */
+/* STATUS */
+/* ======================================= */
+
+#btnStatusTache{
+
+    background-color: #0891b2;
+}
+
+#btnStatusTache:hover{
+
+    background-color: #0e7490;
+}
+
+
+
+/* ======================================= */
+/* SUPPRIMER */
+/* ======================================= */
+
+#btnSupprTache{
+
+    background-color: #dc2626;
+}
+
+#btnSupprTache:hover{
+
+    background-color: #b91c1c;
+}
+
+
+
+/* ======================================= */
+/* BTN AFFICHAGE */
+/* ======================================= */
+
+#btnAffT{
+
+    background-color: #4b5563;
+}
+
+#btnAffT:hover{
+
+    background-color: #374151;
+}
+
+
+
+/* ======================================= */
+/* BTN AJOUTER */
+/* ======================================= */
+
+#btnAddT{
+
+    background-color: #2563eb;
+}
+
+#btnAddT:hover{
+
+    background-color: #1d4ed8;
+}
+
+
+
+/* ======================================= */
+/* FORMULAIRE */
+/* ======================================= */
+
+#divformT{
+
+    /* Nouveau fond plus moderne */
+    background: linear-gradient(
+        135deg,
+        #dbeafe,
+        #e0e7ff
+    );
+
+    /* Bordure légère */
+    border: 1px solid #c7d2fe;
+
+    /* Largeur max */
+    max-width: 650px;
+
+    /* Espacement */
+    padding: 30px;
+
+    /* Coins arrondis */
+    border-radius: 16px;
+
+    /* Ombre moderne */
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.08);
+
+    /* Espacement haut */
+    margin-top: 10px;
+}
+
+
+
+/* ======================================= */
+/* LABELS */
+/* ======================================= */
+
+label{
+
+    display: block;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+
+    color: #1e293b;
+}
+
+
+
+/* ======================================= */
+/* PARAGRAPHES */
+/* ======================================= */
+
+p{
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+
+    color: #1e293b;
+}
+
+
+
+/* ======================================= */
+/* INPUT */
+/* ======================================= */
+
+input{
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 10px;
+
+    font-size: 1rem;
+
+    background-color: #f8fafc;
+
+    transition: 0.3s;
+}
+
+
+
+/* Focus input */
+input:focus{
+
+    outline: none;
+
+    border-color: #2563eb;
+
+    background-color: white;
+
+    box-shadow: 0px 0px 8px rgba(37,99,235,0.3);
+}
+
+
+
+/* ======================================= */
+/* TEXTAREA */
+/* ======================================= */
+
+textarea{
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 10px;
+
+    font-size: 1rem;
+
+    resize: vertical;
+
+    background-color: #f8fafc;
+
+    transition: 0.3s;
+}
+
+
+
+/* Focus textarea */
+textarea:focus{
+
+    outline: none;
+
+    border-color: #2563eb;
+
+    background-color: white;
+
+    box-shadow: 0px 0px 8px rgba(37,99,235,0.3);
+}
+
+
+
+/* ======================================= */
+/* SELECT */
+/* ======================================= */
+
+select{
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 10px;
+
+    font-size: 1rem;
+
+    background-color: #f8fafc;
+
+    transition: 0.3s;
+}
+
+
+
+/* Focus select */
+select:focus{
+
+    outline: none;
+
+    border-color: #2563eb;
+
+    background-color: white;
+
+    box-shadow: 0px 0px 8px rgba(37,99,235,0.3);
+}
+
+
+
+/* ======================================= */
+/* RESPONSIVE TABLETTE */
+/* ======================================= */
+
+@media(max-width: 768px){
+
+    body{
+        padding: 15px;
+    }
+
+    h1{
+        font-size: 2rem;
+    }
+
+    #table th,
+    #table td{
+
+        padding: 10px;
+
+        font-size: 0.9rem;
+    }
+
+    button{
+
+        padding: 8px 10px;
+
+        font-size: 0.8rem;
+    }
+}
+
+
+
+/* ======================================= */
+/* RESPONSIVE MOBILE */
+/* ======================================= */
+
+@media(max-width: 600px){
+
+    #table{
+
+        display: block;
+
+        overflow-x: auto;
+
+        white-space: nowrap;
+    }
+
+    #btnAffT,
+    #btnAddT{
+
+        width: 100%;
+
+        margin-top: 10px;
+    }
+
+    #divformT{
+
+        width: 100%;
+
+        padding: 20px;
+    }
+
+    h1{
+
+        font-size: 1.8rem;
+    }
+}
+
+
+
+
+
+
+/* ======================================= */
+/* DIV INFORMATIONS TACHE */
+/* ======================================= */
+
+#infosTache{
+
+    /* Largeur maximale */
+    max-width: 700px;
+
+    /* Marge haute */
+    margin-top: 25px;
+
+    /* Espacement intérieur */
+    padding: 25px;
+
+    /* Fond */
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #e0e7ff
+    );
+
+    /* Bordure */
+    border: 1px solid #c7d2fe;
+
+    /* Coins arrondis */
+    border-radius: 16px;
+
+    /* Ombre */
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.08);
+
+    /* Animation */
+    animation: apparition 0.4s ease;
+}
+
+
+
+/* ======================================= */
+/* BLOCS D'INFORMATIONS */
+/* ======================================= */
+
+.blocInfo{
+
+    /* Espacement entre les lignes */
+    margin-bottom: 18px;
+
+    /* Espacement intérieur */
+    padding: 12px;
+
+    /* Fond léger */
+    background-color: rgba(255,255,255,0.6);
+
+    /* Bordure gauche */
+    border-left: 5px solid #2563eb;
+
+    /* Coins */
+    border-radius: 10px;
+}
+
+
+
+/* ======================================= */
+/* LABELS */
+/* ======================================= */
+
+.blocInfo span{
+
+    /* Affichage bloc */
+    display: block;
+
+    /* Gras */
+    font-weight: bold;
+
+    /* Couleur sombre */
+    color: #1e293b;
+
+    /* Taille */
+    font-size: 1rem;
+
+    /* Espacement bas */
+    margin-bottom: 5px;
+}
+
+
+
+/* ======================================= */
+/* VALEURS */
+/* ======================================= */
+
+.blocInfo p{
+
+    /* Couleur différente */
+    color: #2563eb;
+
+    /* Taille */
+    font-size: 1rem;
+
+    /* Gras léger */
+    font-weight: 600;
+
+    /* Retour ligne */
+    word-wrap: break-word;
+}
+
+
+
+/* ======================================= */
+/* ANIMATION */
+/* ======================================= */
+
+@keyframes apparition{
+
+    from{
+
+        opacity: 0;
+
+        transform: translateY(20px);
+    }
+
+    to{
+
+        opacity: 1;
+
+        transform: translateY(0px);
+    }
+}
+
+
+
+/* ======================================= */
+/* RESPONSIVE MOBILE */
+/* ======================================= */
+
+@media(max-width: 600px){
+
+    #infosTache{
+
+        width: 100%;
+
+        padding: 18px;
+    }
+
+    .blocInfo span,
+    .blocInfo p{
+
+        font-size: 0.95rem;
+    }
+}

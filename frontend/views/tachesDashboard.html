@@ -1,0 +1,326 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+    <meta charset="UTF-8">
+
+    <!-- Rend la page responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Accueil</title>
+
+    <!-- Fichier CSS -->
+    <link rel="stylesheet" href="/tachesDashboard-style.css">
+
+</head>
+
+<body>
+
+    <!-- Titre principal -->
+    <h1>Tache</h1>
+
+    <!-- Lien vers les projets -->
+    <a href="/dash">Projets</a>
+
+    <!-- Sous-titre -->
+    <h3 id="listeTH3">Liste de taches</h3>
+
+
+    <!-- ================= TABLEAU ================= -->
+
+    <table id="table" border="1">
+
+        <!-- Ligne des titres -->
+        <tr>
+
+            <th>Id</th>
+
+            <th>Titre</th>
+
+            <th>Description</th>
+
+            <th style="display: none;">Status</th>
+
+            <th style="display: none;">Priorité</th>
+
+            <th style="display: none;">Date de fin</th>
+
+            <th style="display: none;">Date de création</th>
+
+            <th>Action</th>
+
+        </tr>
+
+
+
+        <!-- ================================================= -->
+        <!-- ===== SI LE TABLEAU EST VIDE ===== -->
+        <!-- ================================================= -->
+
+        <% if(r.length == 0){ %>
+
+            <tr>
+
+                <!-- colspan fusionne les colonnes -->
+                <td colspan="7" style="text-align: center; padding: 20px;">
+
+                    Aucune tâche disponible
+
+                </td>
+
+            </tr>
+
+        <% } %>
+
+
+
+        <!-- ================================================= -->
+        <!-- ===== AFFICHAGE DES TACHES ===== -->
+        <!-- ================================================= -->
+
+        <% for(i=0 ; i<r.length ; i++){ %>
+
+            <tr>
+
+                <!-- ID caché -->
+                <td style="display: none;">
+                    <%= r[i].tacheID %>
+                </td>
+
+                <!-- Numéro -->
+                <td>
+                    <%= i+1 %>
+                </td>
+
+
+                <!-- Titre -->
+                <td>
+                    <%= r[i].titre %>
+                </td>
+
+                <!-- Description -->
+                <td>
+                    <%= r[i].description %>
+                </td>
+
+                <!-- Status -->
+                <td style="display: none;">
+                    <%= r[i].status %>
+                </td>
+
+                <!-- Priorité -->
+                <td style="display: none;">
+                    <%= r[i].priorite %>
+                </td>
+
+                <!-- Date -->
+                <td style="display: none;">
+                    <%= r[i].due_date %>
+                </td>
+
+                <!-- Date -->
+                <td style="display: none;">
+                    <%= r[i].date_creation %>
+                </td>
+
+                <!-- Boutons -->
+                <td>
+
+                    <button 
+                        id="btnOuvrirTache"
+                        onclick="ouvrirTache(this)"
+                    >
+                        Ouvrir
+                    </button>
+
+
+
+                    <button 
+                        id="btnModifTache"
+                        onclick="modifTache(this)"
+                    >
+                        Modifier
+                    </button>
+
+
+
+                    <button 
+                        id="btnPrioriteTache"
+                        onclick="prioriteTache(this)"
+                    >
+                        Priorite+
+                    </button>
+
+
+
+                    <button 
+                        id="btnStatusTache"
+                        onclick="statusTache(this)"
+                    >
+                        Status+
+                    </button>
+
+
+
+                    <button 
+                        id="btnSupprTache"
+                        onclick="supprTache(this)"
+                    >
+                        Supprimer
+                    </button>
+
+                </td>
+
+
+
+                <!-- Projet ID caché -->
+                <td style="display: none;">
+
+                    <%= r[i].projetID %>
+
+                </td>
+
+            </tr>
+
+        <% } %>
+
+    </table>
+
+    
+    <script>
+
+        // projetID envoyé directement depuis EJS
+        const projetID = "<%= projetID %>";
+
+    </script>
+
+
+    <br><br>
+
+
+    <!-- ================= FORMULAIRE ================= -->
+
+    <div id="divformT" style="display: none;">
+
+        <form id="form" name="form">
+
+            <!-- Titre -->
+            <label for="titreT">
+                Titre
+            </label>
+
+            <input 
+                type="text"
+                id="titreT"
+                name="titreT"
+                placeholder="Titre..."
+            >
+
+            <br><br>
+
+            <!-- Description -->
+            <p>Description</p>
+
+            <textarea 
+                name="desc"
+                id="desc"
+                rows="5"
+                cols="30"
+                placeholder="Description de la tache..."
+            ></textarea>
+
+            <br><br>
+
+            <!-- Status -->
+            <label for="status">
+                Status
+            </label>
+
+            <select id="status">
+
+                <option value="A_faire">
+                    A_faire
+                </option>
+
+                <option value="En_cours">
+                    En_cours
+                </option>
+
+                <option value="Terminer">
+                    Terminer
+                </option>
+
+            </select>
+
+            <br><br>
+
+            <!-- Priorité -->
+            <label for="priorite">
+                Priorité
+            </label>
+
+            <select id="priorite">
+
+                <option value="Moin_important">
+                    Moin important
+                </option>
+
+                <option value="Important">
+                    Important
+                </option>
+
+                <option value="Tres_important">
+                    Très important
+                </option>
+
+            </select>
+
+            <br><br>
+
+            <!-- Date -->
+            <label for="dateFinT">
+                Date de fin
+            </label>
+
+            <input 
+                type="date"
+                id="dateFinT"
+                name="dateFinT"
+            >
+
+        </form>
+
+    </div>
+
+
+    <br>
+
+
+    <!-- Bouton afficher formulaire -->
+    <button 
+        id="btnAffT"
+        onclick="affT()"
+    >
+        + -
+    </button>
+
+
+
+    <!-- Bouton ajouter -->
+    <button 
+        id="btnAddT"
+        onclick="shareFormT()"
+    >
+        + Ajouter
+    </button>
+
+
+
+    <!-- Script JS -->
+    <script src="/tachesDashboard-script.js" defer></script>
+
+</body>
+</html>
+

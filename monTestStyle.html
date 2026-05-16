@@ -1,0 +1,297 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+    <!-- Permet d'utiliser les caractères spéciaux -->
+    <meta charset="UTF-8">
+
+    <!-- Rend la page responsive sur téléphone -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titre affiché dans l'onglet du navigateur -->
+    <title>Boîtes Responsive</title>
+
+    <style>
+
+        /* ============================= */
+        /* ===== STYLE DU BODY ===== */
+        /* ============================= */
+
+        body{
+
+            /* Supprime les marges par défaut */
+            margin: 0;
+
+            /* Supprime les espaces internes par défaut */
+            padding: 0;
+
+            /* Donne toute la hauteur de l'écran */
+            height: 100vh;
+
+            /* Couleur d'arrière-plan */
+            background-color: #f0f0f0;
+
+            /* Police d'écriture */
+            font-family: Arial, Helvetica, sans-serif;
+
+            /* Empêche le débordement horizontal */
+            overflow-x: hidden;
+        }
+
+
+        /* ================================= */
+        /* ===== CONTENEUR PRINCIPAL ===== */
+        /* ================================= */
+
+        .container{
+
+            /* Prend toute la largeur */
+            width: 100%;
+
+            /* Prend toute la hauteur de l'écran */
+            height: 100vh;
+
+            /* Permet de positionner les enfants en absolute */
+            position: relative;
+        }
+
+
+        /* ============================== */
+        /* ===== STYLE DES BOÎTES ===== */
+        /* ============================== */
+
+        .box{
+
+            /* Largeur responsive */
+            width: 22vw;
+
+            /* Largeur minimale */
+            min-width: 140px;
+
+            /* Largeur maximale */
+            max-width: 220px;
+
+            /* Hauteur responsive */
+            height: 15vh;
+
+            /* Hauteur minimale */
+            min-height: 90px;
+
+            /* Hauteur maximale */
+            max-height: 130px;
+
+            /* Couleur de fond */
+            background-color: royalblue;
+
+            /* Couleur du texte */
+            color: white;
+
+            /* Arrondit les coins */
+            border-radius: 15px;
+
+            /* Centre horizontalement le texte */
+            text-align: center;
+
+            /* Centre verticalement le texte */
+            display: flex;
+
+            /* Centre horizontalement avec flex */
+            justify-content: center;
+
+            /* Centre verticalement avec flex */
+            align-items: center;
+
+            /* Taille du texte responsive */
+            font-size: clamp(16px, 2vw, 24px);
+
+            /* Met le texte en gras */
+            font-weight: bold;
+
+            /* Ombre derrière la boîte */
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+
+            /* Animation douce */
+            transition: 0.3s;
+        }
+
+
+        /* ====================================== */
+        /* ===== EFFET AU SURVOL DE LA SOURIS ===== */
+        /* ====================================== */
+
+        .box:hover{
+
+            /* Agrandit légèrement la boîte */
+            transform: scale(1.05);
+        }
+
+
+
+        /* ===================================================== */
+        /* ====== 1. ALIGNEMENT HORIZONTAL (COMMENTÉ) ====== */
+        /* ===================================================== */
+
+        /*
+        .container{
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            padding: 0 50px;
+
+            box-sizing: border-box;
+        }
+        */
+
+
+
+        /* =================================================== */
+        /* ====== 2. ALIGNEMENT VERTICAL (COMMENTÉ) ====== */
+        /* =================================================== */
+
+        /*
+        .container{
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            padding: 50px 0;
+
+            box-sizing: border-box;
+        }
+        */
+
+
+
+        /* ============================================================ */
+        /* ====== 3. ALIGNEMENT CENTRÉ VERTICAL/HORIZONTAL ====== */
+        /* ======================== (COMMENTÉ) ======================== */
+        /* ============================================================ */
+
+        /*
+        .container{
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+
+            align-items: center;
+
+            gap: 20px;
+        }
+        */
+
+
+
+        /* ===================================================== */
+        /* ====== 4. ALIGNEMENT EN DIAGONALE (ACTIF) ====== */
+        /* ===================================================== */
+
+
+        /* Première boîte : en haut à gauche */
+        .box1{
+
+            /* Position libre */
+            position: absolute;
+
+            /* Distance depuis le haut */
+            top: 5%;
+
+            /* Distance depuis la gauche */
+            left: 5%;
+        }
+
+
+
+        /* Deuxième boîte : au centre */
+        .box2{
+
+            /* Position libre */
+            position: absolute;
+
+            /* Descend au milieu */
+            top: 50%;
+
+            /* Va au milieu horizontal */
+            left: 50%;
+
+            /* Corrige le centrage exact */
+            transform: translate(-50%, -50%);
+        }
+
+
+
+        /* Troisième boîte : en bas à droite */
+        .box3{
+
+            /* Position libre */
+            position: absolute;
+
+            /* Distance depuis le bas */
+            bottom: 5%;
+
+            /* Distance depuis la droite */
+            right: 5%;
+        }
+
+
+
+        /* ===================================================== */
+        /* ====== RESPONSIVE POUR PETITS ÉCRANS ====== */
+        /* ===================================================== */
+
+        @media (max-width: 600px){
+
+            .box{
+
+                /* Boîtes plus grandes sur téléphone */
+                width: 55vw;
+
+                /* Hauteur adaptée */
+                height: 12vh;
+
+                /* Taille du texte réduite */
+                font-size: 18px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Conteneur principal -->
+    <div class="container">
+
+        <!-- Première boîte -->
+        <div class="box box1">
+            BOX 1
+        </div>
+
+        <!-- Deuxième boîte -->
+        <div class="box box2">
+            BOX 2
+        </div>
+
+        <!-- Troisième boîte -->
+        <div class="box box3">
+            BOX 3
+        </div>
+
+    </div>
+
+</body>
+</html>
+```
